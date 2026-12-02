@@ -1,0 +1,29 @@
+# Quartus Prime
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.sof
+*.pof
+*.jdi
+*.sld
+*.done
+*.qws
+*.bak
+
+# Platform Designer / Nios V
+**/bsp/
+**/build/
+**/.qsys_edit/
+*_generation.rpt
+
+# Système / Éditeurs
+.vscode/
+*.swp
+*~

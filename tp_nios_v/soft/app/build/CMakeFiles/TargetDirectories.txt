@@ -1,0 +1,9 @@
+/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/app.elf.dir
+/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/create-objdump.dir
+/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/niosv-stack-report.dir
+/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/create-hex.dir
+/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/edit_cache.dir
+/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/rebuild_cache.dir
+/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/bsp/CMakeFiles/hal2_bsp.dir
+/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/bsp/CMakeFiles/edit_cache.dir
+/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/bsp/CMakeFiles/rebuild_cache.dir

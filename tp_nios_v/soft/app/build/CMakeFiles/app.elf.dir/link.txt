@@ -1,0 +1,1 @@
+/home/arnaud/altera_lite/24.1std/niosv/bin/riscv32-unknown-elf-gcc -g -march=rv32i_zicsr -mabi=ilp32 -nostdlib CMakeFiles/app.elf.dir/main.c.obj -o app.elf  -T /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/linker.x -nostdlib -Wl,--start-group bsp/libhal2_bsp.a -lc -lstdc++ -lgcc -lm -Wl,--end-group 

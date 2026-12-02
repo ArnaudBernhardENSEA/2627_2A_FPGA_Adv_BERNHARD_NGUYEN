@@ -1,0 +1,379 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:228 (message)"
+      - "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/CMakeLists.txt:5 (project)"
+    message: |
+      The target system is: Generic -  - Nios V/m
+      The host system is: Linux - 6.17.0-1033-oem - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /home/arnaud/altera_lite/24.1std/niosv/bin/riscv32-unknown-elf-gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/3.28.3/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /home/arnaud/altera_lite/24.1std/niosv/bin/riscv32-unknown-elf-g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/3.28.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-oK195z"
+      binary: "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-oK195z"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-oK195z'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_adea5/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_adea5.dir/build.make CMakeFiles/cmTC_adea5.dir/build
+        gmake[1]: Entering directory '/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-oK195z'
+        Building C object CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj
+        /home/arnaud/altera_lite/24.1std/niosv/bin/riscv32-unknown-elf-gcc   -v -o CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/home/arnaud/altera_lite/24.1std/niosv/bin/riscv32-unknown-elf-gcc
+        Target: riscv-none-elf
+        Configured with: /__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/sources/gcc-13.2.0/configure --prefix=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/application --with-sysroot=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/application/riscv-none-elf --with-native-system-header-dir=/include --infodir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/info --mandir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/man --htmldir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/html --pdfdir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/pdf --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu --target=riscv-none-elf --disable-libgomp --disable-libmudflap --disable-libquadmath --disable-libsanitizer --disable-libssp --disable-nls --disable-shared --disable-threads --disable-tls --enable-checking=release --enable-languages=c,c++,fortran --with-gmp=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install --with-newlib --with-pkgversion='xPack GNU RISC-V Embedded GCC x86_64' --with-gnu-as --with-gnu-ld --with-system-zlib --with-abi=ilp32 --with-arch=rv32imac --enable-multilib
+        Thread model: single
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.2.0 (xPack GNU RISC-V Embedded GCC x86_64) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_adea5.dir/'
+         /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../libexec/gcc/riscv-none-elf/13.2.0/cc1 -quiet -v -imultilib . -iprefix /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/ -isysroot /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_adea5.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -march=rv32imac -mabi=ilp32 -misa-spec=20191213 -march=rv32imac -version -o /tmp/ccnktrW2.s
+        GNU C17 (xPack GNU RISC-V Embedded GCC x86_64) version 13.2.0 (riscv-none-elf)
+        	compiled by GNU C version 13.2.0, GMP version 6.3.0, MPFR version 4.2.0, MPC version 1.3.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/include"
+        ignoring nonexistent directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf/usr/local/include"
+        ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/include-fixed"
+        ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include"
+        ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include
+         /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include-fixed
+         /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include
+        End of search list.
+        Compiler executable checksum: 012679f433d677f3e3316f03c34e272a
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_adea5.dir/'
+         /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/bin/as -v --traditional-format -march=rv32imac -march=rv32imac -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj /tmp/ccnktrW2.s
+        GNU assembler version 2.41 (riscv-none-elf) using BFD version (xPack GNU RISC-V Embedded GCC x86_64) 2.41
+        COMPILER_PATH=/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../libexec/gcc/riscv-none-elf/13.2.0/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../libexec/gcc/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/bin/
+        LIBRARY_PATH=/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/lib/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.'
+        Linking C static library libcmTC_adea5.a
+        /usr/bin/cmake -P CMakeFiles/cmTC_adea5.dir/cmake_clean_target.cmake
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_adea5.dir/link.txt --verbose=1
+        riscv32-unknown-elf-ar qc libcmTC_adea5.a CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj
+        /usr/bin/ranlib libcmTC_adea5.a
+        gmake[1]: Leaving directory '/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-oK195z'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/CMakeLists.txt:5 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include]
+          add: [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include-fixed]
+          add: [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include]
+        end of search list found
+        collapse include dir [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include] ==> [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include]
+        collapse include dir [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include-fixed] ==> [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include-fixed]
+        collapse include dir [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include] ==> [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include]
+        implicit include dirs: [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include;/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include-fixed;/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/CMakeLists.txt:5 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(riscv32-unknown-elf-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-oK195z']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_adea5/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_adea5.dir/build.make CMakeFiles/cmTC_adea5.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-oK195z']
+        ignore line: [Building C object CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [/home/arnaud/altera_lite/24.1std/niosv/bin/riscv32-unknown-elf-gcc   -v -o CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/arnaud/altera_lite/24.1std/niosv/bin/riscv32-unknown-elf-gcc]
+        ignore line: [Target: riscv-none-elf]
+        ignore line: [Configured with: /__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/sources/gcc-13.2.0/configure --prefix=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/application --with-sysroot=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/application/riscv-none-elf --with-native-system-header-dir=/include --infodir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/info --mandir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/man --htmldir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/html --pdfdir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/pdf --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu --target=riscv-none-elf --disable-libgomp --disable-libmudflap --disable-libquadmath --disable-libsanitizer --disable-libssp --disable-nls --disable-shared --disable-threads --disable-tls --enable-checking=release --enable-languages=c,c++,fortran --with-gmp=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install --with-newlib --with-pkgversion='xPack GNU RISC-V Embedded GCC x86_64' --with-gnu-as --with-gnu-ld --with-system-zlib --with-abi=ilp32 --with-arch=rv32imac --enable-multilib]
+        ignore line: [Thread model: single]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.2.0 (xPack GNU RISC-V Embedded GCC x86_64) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_adea5.dir/']
+        ignore line: [ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../libexec/gcc/riscv-none-elf/13.2.0/cc1 -quiet -v -imultilib . -iprefix /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/ -isysroot /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_adea5.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -march=rv32imac -mabi=ilp32 -misa-spec=20191213 -march=rv32imac -version -o /tmp/ccnktrW2.s]
+        ignore line: [GNU C17 (xPack GNU RISC-V Embedded GCC x86_64) version 13.2.0 (riscv-none-elf)]
+        ignore line: [	compiled by GNU C version 13.2.0  GMP version 6.3.0  MPFR version 4.2.0  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/include"]
+        ignore line: [ignoring nonexistent directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf/usr/local/include"]
+        ignore line: [ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/include-fixed"]
+        ignore line: [ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include"]
+        ignore line: [ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include]
+        ignore line: [ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include-fixed]
+        ignore line: [ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 012679f433d677f3e3316f03c34e272a]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_adea5.dir/']
+        ignore line: [ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/bin/as -v --traditional-format -march=rv32imac -march=rv32imac -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj /tmp/ccnktrW2.s]
+        ignore line: [GNU assembler version 2.41 (riscv-none-elf) using BFD version (xPack GNU RISC-V Embedded GCC x86_64) 2.41]
+        ignore line: [COMPILER_PATH=/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../libexec/gcc/riscv-none-elf/13.2.0/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../libexec/gcc/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/bin/]
+        ignore line: [LIBRARY_PATH=/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/lib/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C static library libcmTC_adea5.a]
+        ignore line: [/usr/bin/cmake -P CMakeFiles/cmTC_adea5.dir/cmake_clean_target.cmake]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_adea5.dir/link.txt --verbose=1]
+        ignore line: [riscv32-unknown-elf-ar qc libcmTC_adea5.a CMakeFiles/cmTC_adea5.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [/usr/bin/ranlib libcmTC_adea5.a]
+        ignore line: [gmake[1]: Leaving directory '/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-oK195z']
+        ignore line: []
+        ignore line: []
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-aFoErM"
+      binary: "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-aFoErM"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-aFoErM'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_14a2c/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_14a2c.dir/build.make CMakeFiles/cmTC_14a2c.dir/build
+        gmake[1]: Entering directory '/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-aFoErM'
+        Building CXX object CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj
+        /home/arnaud/altera_lite/24.1std/niosv/bin/riscv32-unknown-elf-g++   -v -o CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/home/arnaud/altera_lite/24.1std/niosv/bin/riscv32-unknown-elf-g++
+        Target: riscv-none-elf
+        Configured with: /__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/sources/gcc-13.2.0/configure --prefix=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/application --with-sysroot=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/application/riscv-none-elf --with-native-system-header-dir=/include --infodir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/info --mandir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/man --htmldir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/html --pdfdir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/pdf --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu --target=riscv-none-elf --disable-libgomp --disable-libmudflap --disable-libquadmath --disable-libsanitizer --disable-libssp --disable-nls --disable-shared --disable-threads --disable-tls --enable-checking=release --enable-languages=c,c++,fortran --with-gmp=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install --with-newlib --with-pkgversion='xPack GNU RISC-V Embedded GCC x86_64' --with-gnu-as --with-gnu-ld --with-system-zlib --with-abi=ilp32 --with-arch=rv32imac --enable-multilib
+        Thread model: single
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.2.0 (xPack GNU RISC-V Embedded GCC x86_64) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_14a2c.dir/'
+         /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../libexec/gcc/riscv-none-elf/13.2.0/cc1plus -quiet -v -imultilib . -iprefix /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/ -isysroot /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_14a2c.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -march=rv32imac -mabi=ilp32 -misa-spec=20191213 -march=rv32imac -version -o /tmp/ccRDlyuI.s
+        GNU C++17 (xPack GNU RISC-V Embedded GCC x86_64) version 13.2.0 (riscv-none-elf)
+        	compiled by GNU C version 13.2.0, GMP version 6.3.0, MPFR version 4.2.0, MPC version 1.3.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0"
+        ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0/riscv-none-elf/."
+        ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0/backward"
+        ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/include"
+        ignoring nonexistent directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf/usr/local/include"
+        ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/include-fixed"
+        ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include"
+        ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0
+         /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0/riscv-none-elf/.
+         /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0/backward
+         /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include
+         /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include-fixed
+         /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include
+        End of search list.
+        Compiler executable checksum: 676322025239c079dd03797aba83a59a
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_14a2c.dir/'
+         /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/bin/as -v --traditional-format -march=rv32imac -march=rv32imac -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj /tmp/ccRDlyuI.s
+        GNU assembler version 2.41 (riscv-none-elf) using BFD version (xPack GNU RISC-V Embedded GCC x86_64) 2.41
+        COMPILER_PATH=/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../libexec/gcc/riscv-none-elf/13.2.0/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../libexec/gcc/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/bin/
+        LIBRARY_PATH=/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/lib/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX static library libcmTC_14a2c.a
+        /usr/bin/cmake -P CMakeFiles/cmTC_14a2c.dir/cmake_clean_target.cmake
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_14a2c.dir/link.txt --verbose=1
+        riscv32-unknown-elf-ar qc libcmTC_14a2c.a CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj
+        /usr/bin/ranlib libcmTC_14a2c.a
+        gmake[1]: Leaving directory '/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-aFoErM'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/CMakeLists.txt:5 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0]
+          add: [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0/riscv-none-elf/.]
+          add: [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0/backward]
+          add: [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include]
+          add: [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include-fixed]
+          add: [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include]
+        end of search list found
+        collapse include dir [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0] ==> [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/c++/13.2.0]
+        collapse include dir [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0/riscv-none-elf/.] ==> [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/c++/13.2.0/riscv-none-elf]
+        collapse include dir [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0/backward] ==> [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/c++/13.2.0/backward]
+        collapse include dir [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include] ==> [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include]
+        collapse include dir [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include-fixed] ==> [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include-fixed]
+        collapse include dir [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include] ==> [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include]
+        implicit include dirs: [/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/c++/13.2.0;/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/c++/13.2.0/riscv-none-elf;/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/c++/13.2.0/backward;/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include;/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include-fixed;/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/CMakeLists.txt:5 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(riscv32-unknown-elf-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-aFoErM']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_14a2c/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_14a2c.dir/build.make CMakeFiles/cmTC_14a2c.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-aFoErM']
+        ignore line: [Building CXX object CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [/home/arnaud/altera_lite/24.1std/niosv/bin/riscv32-unknown-elf-g++   -v -o CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/arnaud/altera_lite/24.1std/niosv/bin/riscv32-unknown-elf-g++]
+        ignore line: [Target: riscv-none-elf]
+        ignore line: [Configured with: /__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/sources/gcc-13.2.0/configure --prefix=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/application --with-sysroot=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/application/riscv-none-elf --with-native-system-header-dir=/include --infodir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/info --mandir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/man --htmldir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/html --pdfdir=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install/share/pdf --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu --target=riscv-none-elf --disable-libgomp --disable-libmudflap --disable-libquadmath --disable-libsanitizer --disable-libssp --disable-nls --disable-shared --disable-threads --disable-tls --enable-checking=release --enable-languages=c,c++,fortran --with-gmp=/__w/riscv-none-elf-gcc-xpack/riscv-none-elf-gcc-xpack/build/linux-x64/x86_64-pc-linux-gnu/install --with-newlib --with-pkgversion='xPack GNU RISC-V Embedded GCC x86_64' --with-gnu-as --with-gnu-ld --with-system-zlib --with-abi=ilp32 --with-arch=rv32imac --enable-multilib]
+        ignore line: [Thread model: single]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.2.0 (xPack GNU RISC-V Embedded GCC x86_64) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_14a2c.dir/']
+        ignore line: [ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../libexec/gcc/riscv-none-elf/13.2.0/cc1plus -quiet -v -imultilib . -iprefix /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/ -isysroot /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_14a2c.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -march=rv32imac -mabi=ilp32 -misa-spec=20191213 -march=rv32imac -version -o /tmp/ccRDlyuI.s]
+        ignore line: [GNU C++17 (xPack GNU RISC-V Embedded GCC x86_64) version 13.2.0 (riscv-none-elf)]
+        ignore line: [	compiled by GNU C version 13.2.0  GMP version 6.3.0  MPFR version 4.2.0  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0"]
+        ignore line: [ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0/riscv-none-elf/."]
+        ignore line: [ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0/backward"]
+        ignore line: [ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/include"]
+        ignore line: [ignoring nonexistent directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf/usr/local/include"]
+        ignore line: [ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/include-fixed"]
+        ignore line: [ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include"]
+        ignore line: [ignoring duplicate directory "/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0]
+        ignore line: [ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0/riscv-none-elf/.]
+        ignore line: [ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include/c++/13.2.0/backward]
+        ignore line: [ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include]
+        ignore line: [ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/include-fixed]
+        ignore line: [ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 676322025239c079dd03797aba83a59a]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_14a2c.dir/']
+        ignore line: [ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/bin/as -v --traditional-format -march=rv32imac -march=rv32imac -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj /tmp/ccRDlyuI.s]
+        ignore line: [GNU assembler version 2.41 (riscv-none-elf) using BFD version (xPack GNU RISC-V Embedded GCC x86_64) 2.41]
+        ignore line: [COMPILER_PATH=/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../libexec/gcc/riscv-none-elf/13.2.0/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../libexec/gcc/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/bin/]
+        ignore line: [LIBRARY_PATH=/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/lib/:/home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../riscv-none-elf/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX static library libcmTC_14a2c.a]
+        ignore line: [/usr/bin/cmake -P CMakeFiles/cmTC_14a2c.dir/cmake_clean_target.cmake]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_14a2c.dir/link.txt --verbose=1]
+        ignore line: [riscv32-unknown-elf-ar qc libcmTC_14a2c.a CMakeFiles/cmTC_14a2c.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [/usr/bin/ranlib libcmTC_14a2c.a]
+        ignore line: [gmake[1]: Leaving directory '/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/app/build/CMakeFiles/CMakeScratch/TryCompile-aFoErM']
+        ignore line: []
+        ignore line: []
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:1131 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineASMCompiler.cmake:131 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "/home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/CMakeLists.txt:7 (enable_language)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      riscv32-unknown-elf-gcc (xPack GNU RISC-V Embedded GCC x86_64) 13.2.0
+      Copyright (C) 2023 Free Software Foundation, Inc.
+      This is free software; see the source for copying conditions.  There is NO
+      warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+      
+...

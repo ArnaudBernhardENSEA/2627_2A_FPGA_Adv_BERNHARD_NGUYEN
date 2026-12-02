@@ -1,0 +1,19 @@
+bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj: \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/drivers/src/altera_avalon_jtag_uart_fd.c \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/alt_types.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/sys/alt_dev.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/./system.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/./linker.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/sys/alt_llist.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/priv/alt_dev_llist.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_jtag_uart.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include/stddef.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/sys/alt_alarm.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/sys/alt_llist.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/priv/alt_alarm.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/sys/alt_warning.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/os/alt_hooks.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/os/alt_sem.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/priv/alt_no_error.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/os/alt_flag.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/drivers/inc/altera_avalon_jtag_uart_fd.h

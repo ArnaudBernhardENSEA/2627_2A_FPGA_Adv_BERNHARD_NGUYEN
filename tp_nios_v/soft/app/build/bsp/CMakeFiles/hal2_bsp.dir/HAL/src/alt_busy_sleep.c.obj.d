@@ -1,0 +1,20 @@
+bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_busy_sleep.c.obj: \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/src/alt_busy_sleep.c \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include/limits.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include/syslimits.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/limits.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/newlib.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/_newlib_version.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/sys/cdefs.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/machine/_default_types.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/sys/features.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include/stddef.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/sys/syslimits.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/./system.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/./linker.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/alt_types.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/sys/alt_timestamp.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/intel_niosv.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/alt_types.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/io.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/priv/alt_busy_sleep.h

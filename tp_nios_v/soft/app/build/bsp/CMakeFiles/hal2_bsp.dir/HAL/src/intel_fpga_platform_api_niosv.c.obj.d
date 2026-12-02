@@ -1,0 +1,21 @@
+bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_platform_api_niosv.c.obj: \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/src/intel_fpga_platform_api_niosv.c \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/intel_fpga_platform_api.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_platform_api_niosv.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/./system.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/./linker.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include/stdarg.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include/stdbool.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_api_cmn_msg.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include/stdint.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/stdint.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/machine/_default_types.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/sys/features.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/_newlib_version.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/sys/_intsup.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/riscv-none-elf/include/sys/_stdint.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/intel_fpga_platform.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_platform_niosv.h \
+ /home/arnaud/altera_lite/xpack-riscv-none-elf-gcc-13.2.0-2/lib/gcc/riscv-none-elf/13.2.0/include/stddef.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_api_cmn_dfl.h \
+ /home/arnaud/Documents/2A/FPGA_Avance/tp_nios_v/soft/bsp/HAL/inc/sys/intel_fpga_api_cmn_inf.h
